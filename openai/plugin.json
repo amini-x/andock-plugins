@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "andock",
-  "version": "0.4.1",
+  "version": "0.5.0",
   "description": "Connect your mailbox from most email providers. Get a briefing of new mail, see who waits for your reply, follow up on quotes and invoices, and write drafts.",
   "author": {
     "name": "AMINI GmbH",
@@ -89,7 +89,7 @@
         "commerce_description": "Andock does not sell products or process payments."
       },
       "publication": {
-        "release_notes": "Adds the review test cases, a shorter subtitle and a description that fits every provider. ChatGPT now asks only for the profile and email scopes when you connect."
+        "release_notes": "Adds the review test cases, a shorter subtitle and a description that fits every provider. ChatGPT now asks only for the profile and email scopes when you connect. Your assistant can now pass feedback to the Andock team when you say \"tell the Andock team\"."
       }
     }
   }
