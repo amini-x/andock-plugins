@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "andock",
-  "version": "0.5.0",
+  "version": "0.6.1",
   "description": "Connect your mailbox from most email providers. Get a briefing of new mail, see who waits for your reply, follow up on quotes and invoices, and write drafts.",
   "author": {
     "name": "AMINI GmbH",
